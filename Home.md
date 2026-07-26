@@ -29,9 +29,7 @@ Use automated input only where it is permitted.
 
 ## Screenshots
 
-> **Screenshot placeholder — Main window**
->
-> Add one clean screenshot of the expanded main window in dark mode. It should show the interval, action, repeat, position, and live area without a modal or active run.
+<img width="522" height="558" alt="image" src="https://github.com/user-attachments/assets/6198e340-f879-4eb9-9f0a-7aa279f2f182" />
 
 ## Support and feedback
 
