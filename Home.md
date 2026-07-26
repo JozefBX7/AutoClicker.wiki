@@ -31,7 +31,7 @@ Use automated input only where it is permitted.
 
 ## Screenshots
 
-<img width="522" height="580" alt="image" src="https://github.com/user-attachments/assets/608d64c3-d839-462e-9905-846348889bb3" />
+<img width="522" height="580" alt="image" src="https://github.com/user-attachments/assets/0f6def38-22d8-4c72-84c4-869067818f77" />
 
 ## Support and feedback
 
