@@ -29,7 +29,7 @@ Use automated input only where it is permitted.
 
 ## Screenshots
 
-<img width="522" height="558" alt="image" src="https://github.com/user-attachments/assets/6198e340-f879-4eb9-9f0a-7aa279f2f182" />
+<img width="522" height="558" alt="image" src="https://github.com/user-attachments/assets/70d61553-65a9-4e7a-bfd4-40907915170e" />
 
 ## Support and feedback
 
