@@ -25,6 +25,8 @@ When changing a key, the old global hotkey is temporarily not allowed to trigger
 
 Use the **Pulse** button to choose how long each generated click or key press stays down. The default is **3 ms**. Choose **Off** to send the original immediate down/up packet, or choose 1–5 ms when a game needs a short held input to recognize it.
 
+Custom sequences inherit this setting for every click and key step by default. In the custom-sequence editor, clear **Use global input pulse** to opt that sequence out: all of its click/key steps then use immediate input while its explicit wait steps remain unchanged. The choice is saved with each sequence preset.
+
 ## Target window
 
 Targeting is optional. Leave **Executable name** blank to send input to whichever window is active. Enter an executable name such as `notepad.exe` to run only while any window from that program is active.
