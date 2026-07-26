@@ -27,6 +27,12 @@ Use the **Pulse** button to choose how long each generated click or key press st
 
 Custom sequences inherit this setting for every click and key step by default. In the custom-sequence editor, clear **Use global input pulse** to opt that sequence out: all of its click/key steps then use immediate input while its explicit wait steps remain unchanged. The choice is saved with each sequence preset.
 
+## Input jitter
+
+Use **Jitter** beside Pulse to add a random extra delay after every configured base interval. Set the maximum extra delay from milliseconds up to 365 days; AutoClicker chooses a different value between zero and that maximum for each action or complete custom-sequence run.
+
+Jitter is global, is saved with **Set as default** and full backups, and is off by default. It never makes input happen earlier than the configured interval. It adds extra time only, so a 100 ms interval with up to 50 ms jitter results in delays from 100 to 150 ms.
+
 ## Target window
 
 Targeting is optional. Leave **Executable name** blank to send input to whichever window is active. Enter an executable name such as `notepad.exe` to run only while any window from that program is active.

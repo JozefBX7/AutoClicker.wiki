@@ -12,7 +12,7 @@ The pin button keeps AutoClicker above other windows. Pin state is remembered. T
 
 - Interval, action, click type, repeat rule, and fixed position.
 - Chosen keyboard input or custom sequence.
-- Input-pulse duration and target-window restriction.
+- Input-pulse duration, input jitter, and target-window restriction.
 - Global hotkey and its modifiers.
 - RGB settings.
 
