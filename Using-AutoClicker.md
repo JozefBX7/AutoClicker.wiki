@@ -29,11 +29,11 @@ Custom sequences inherit this setting for every click and key step by default. I
 
 ## Input jitter
 
-Use **Jitter** beside Pulse to add a random extra delay after every configured base interval. Set the maximum extra delay from milliseconds up to 59.999 seconds; AutoClicker chooses a different value between zero and that maximum for each action or complete custom-sequence run.
+Use **Jitter** beside Pulse to vary every configured base interval by a random amount. Set the maximum variation from milliseconds up to 59.999 seconds; AutoClicker chooses a different earlier or later offset within that range for each action or complete custom-sequence run.
 
 Jitter is global, is saved with **Set as default** and full backups, and is off by default. The Jitter button uses an active accent when it is enabled. Use **Clear** in the Jitter dialog to set the maximum back to zero and disable it.
 
-It never makes input happen earlier than the configured interval. It adds extra time only, so a 100 ms interval with up to 50 ms jitter results in delays from 100 to 150 ms. When disabled, AutoClicker does not create a jitter generator or add jitter timing work.
+For example, a 100 ms interval with up to 40 ms jitter results in delays from 60 to 140 ms. If the selected variation is larger than the base interval, AutoClicker still keeps the effective delay at least 1 ms. When disabled, AutoClicker does not create a jitter generator or add jitter timing work.
 
 ## Target window
 
