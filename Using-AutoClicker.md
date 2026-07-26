@@ -43,6 +43,8 @@ Use the search icon beside **Executable name** to open the visible-window choose
 
 For fixed mouse coordinates, AutoClicker also skips the click unless the point is inside the active target window's client area. This prevents a moved or resized window from causing a click in another app. Target-window mode does not support **Hold** actions.
 
+The live test area is disabled while target-window mode is active because generated input is restricted to the selected target.
+
 ## Worker priority
 
 In **Settings**, the click worker defaults to **Normal** priority so it does not compete with the foreground game or app. **Above Normal** is an optional compatibility setting for systems where Windows delays the worker too often; it can affect the foreground app's scheduling, so use it only if it improves that specific setup.
