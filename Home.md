@@ -1,6 +1,6 @@
 # AutoClicker
 
-AutoClicker is a compact Windows tool for repeating mouse clicks, keyboard keys, and custom sequences. It includes a global stop hotkey, saved settings, and optional OpenRGB feedback.
+AutoClicker is a compact Windows tool for repeating mouse clicks, keyboard keys, and custom sequences. It includes a global stop hotkey, saved settings, configurable input pulses, optional foreground-window targeting, and optional OpenRGB feedback.
 
 Use automated input only where it is permitted.
 
@@ -21,6 +21,8 @@ Use automated input only where it is permitted.
 - Space, Enter, or any picked keyboard key.
 - Repeating until stopped or for a chosen number of runs.
 - Fixed cursor coordinates or the current pointer position.
+- Optional executable or specific-window targeting while the target is foreground.
+- Configurable 0–5 ms input pulses for games that need a short held input.
 - Custom sequences with click, key, and independent wait events.
 - Saved sequence presets, full backups, and sequence import/export.
 - Global configurable hotkey (F6 by default), pin-to-top, dark/light themes, and a compact view.

@@ -21,6 +21,22 @@ For mouse actions, choose **Single** or **Double** in the neighbouring Action me
 
 When changing a key, the old global hotkey is temporarily not allowed to trigger AutoClicker. Press Escape to cancel key capture.
 
+## Input pulse
+
+Use the **Pulse** button to choose how long each generated click or key press stays down. The default is **3 ms**. Choose **Off** to send the original immediate down/up packet, or choose 1–5 ms when a game needs a short held input to recognize it.
+
+## Target window
+
+Targeting is optional. Leave **Executable name** blank to send input to whichever window is active. Enter an executable name such as `notepad.exe` to run only while any window from that program is active.
+
+Use the search icon beside **Executable name** to open the visible-window chooser for a specific target. Selecting a window stores both its executable name and title. If that window loses focus, AutoClicker skips clicks and keys until it is active again.
+
+For fixed mouse coordinates, AutoClicker also skips the click unless the point is inside the active target window's client area. This prevents a moved or resized window from causing a click in another app. Target-window mode does not support **Hold** actions.
+
+## Worker priority
+
+In **Settings**, the click worker defaults to **Normal** priority so it does not compete with the foreground game or app. **Above Normal** is an optional compatibility setting for systems where Windows delays the worker too often; it can affect the foreground app's scheduling, so use it only if it improves that specific setup.
+
 ## Repeat and position
 
 Choose one repeat mode:

@@ -4,7 +4,7 @@
 
 On a fresh installation, AutoClicker follows Windows’ app light/dark preference. The title-bar theme button then switches between the matching dark and light themes and saves that explicit choice for later starts. The layout is intentionally identical in both modes; only colours and contrast change.
 
-The pin button keeps AutoClicker above other windows. Pin state is remembered. The centre bar at the footer edge hides or shows the configuration area; compact mode also hides **Set as default** and is remembered between runs. The app starts centred.
+The pin button keeps AutoClicker above other windows. Pin state is remembered. The centre bar at the footer edge hides or shows the configuration area; compact mode also hides **Set as default** and is remembered between runs. The optional worker-priority setting is also remembered. The app starts centred.
 
 ## Defaults
 
@@ -12,10 +12,11 @@ The pin button keeps AutoClicker above other windows. Pin state is remembered. T
 
 - Interval, action, click type, repeat rule, and fixed position.
 - Chosen keyboard input or custom sequence.
+- Input-pulse duration and target-window restriction.
 - Global hotkey and its modifiers.
 - RGB settings.
 
-In **Settings**, **Reset to defaults** asks for confirmation and restores every setting to the original state, including F6, a 100 ms interval, disabled RGB lighting, and enabled crash recovery.
+In **Settings**, **Reset to defaults** asks for confirmation and restores every setting to the original state, including F6, a 100 ms interval, a 3 ms input pulse, no target-window restriction, Normal worker priority, disabled RGB lighting, and enabled crash recovery.
 
 ## Full configuration backup
 
@@ -26,6 +27,7 @@ A full backup includes:
 - Main defaults and the current custom sequence.
 - RGB/OpenRGB configuration.
 - Theme, pin, and compact-window preference.
+- Worker-priority preference.
 - Every saved sequence preset.
 
 The backup has a schema version, allowing later app releases to retain backward compatibility. Importing applies the backup after validation; stop AutoClicker before importing.
