@@ -51,6 +51,8 @@ For mouse actions, select either:
 - **Current cursor position** — follows the pointer at the moment each action is sent.
 - **Fixed** — sends clicks at the supplied X/Y screen coordinates.
 
+Use the pencil beside the X/Y fields to pick a fixed position directly. The picker shows the live screen coordinates beside the cursor on each monitor; click anywhere to select that location, or press Escape to cancel. Choosing a location automatically switches to **Fixed** mode and fills in its X/Y values.
+
 Keyboard and custom-sequence actions do not need a cursor position, though a sequence can still contain mouse events.
 
 ## Global hotkey
