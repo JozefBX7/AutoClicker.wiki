@@ -4,11 +4,12 @@ AutoClicker stops active input when you stop or close it. Crash recovery is opti
 
 ## How input stops
 
-- The global hotkey starts and stops AutoClicker from anywhere.
+- Simple mode has one global hotkey; Advanced mode registers each enabled profile hotkey independently.
+- Advanced actions use independent workers so concurrent hotkeys do not queue behind one another.
 - The Stop button is separate from Start so generated clicks cannot immediately press it.
 - Closing the window or ending the app stops the active run.
 - A single-instance mutex prevents two copies from running. Starting a second copy focuses the existing window instead.
-- Settings cannot be opened while the worker is active.
+- Settings cannot be opened while an action is active, and profile management is paused while an Advanced action is running.
 
 ## GUI heartbeat
 

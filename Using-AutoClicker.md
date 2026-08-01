@@ -1,10 +1,38 @@
 # Using AutoClicker
 
+## Simple and Advanced mode
+
+**Simple mode** is the compact, one-action setup. It has one global hotkey, shown in the title bar, and **Set as default** stores that complete Simple-mode configuration for future starts.
+
+**Advanced mode** is for several actions at once. A profile is a named set of up to 15 hotkeys. Each tile shows its bound key and action; enabled hotkeys can run concurrently. The tile controls are hidden from ten actions onward to keep the footer compact, but the global triggers still work.
+
+Profiles are saved deliberately. A dot and save icon in the profile bar mean the selected profile has unsaved content changes. A blank new profile with no changes can be abandoned without a warning. Switching away from a changed profile offers Save, Discard, or Cancel in one prompt.
+
+- Click a profile pill, including the selected one, to edit its profile defaults.
+- Click a hotkey tile to edit just that action. Ctrl+click tiles to select several and use their shared right-click options.
+- Click empty header or footer space to return to global Advanced defaults.
+- Press **?** in the Advanced header for this guidance inside the app.
+- Use **+** on the right of the tiles to add an action. It captures a key or supported mouse button immediately; cancelling capture removes the unfinished action.
+
+Right-click a tile for its enabled state, inherited defaults, lighting, copying, or deletion. Drag tiles by their header to reorder them. Right-click a profile to rename, duplicate, export, configure its defaults and lighting, or return selected settings to app defaults. The **…** profile menu imports a profile.
+
+## Defaults and overrides in Advanced mode
+
+Advanced settings have three levels:
+
+1. **Global Advanced defaults** are used when no profile or hotkey setting overrides them.
+2. **Profile defaults** apply to that profile’s hotkeys.
+3. **Hotkey overrides** apply only to the selected hotkey.
+
+Repeat rule, cursor position, target window, input jitter, and input pulse can be inherited or overridden independently at profile and hotkey level. The action itself—its hotkey, input, and interval—always belongs to that action. Lighting follows the same order: app lighting, then optional profile lighting, then optional hotkey lighting.
+
+Use the section overlay when editing a profile or hotkey to override it. The appropriate **Use app defaults** or inherited-defaults command can return selected sections, or all sections, to the parent level. In a multi-selection, only compatible shared operations are shown.
+
 ## Interval
 
 Set hours, minutes, seconds, and milliseconds. Clicking one of these fields selects its current value, ready to replace. The entered delay is the time between individual actions, or between complete custom-sequence runs.
 
-For demanding games or applications, Windows scheduling can still introduce small variation. AutoClicker uses native input and waitable timing where appropriate, but no desktop application can guarantee an exact millisecond interval under system load.
+For demanding games or applications, Windows scheduling can still introduce small variation. AutoClicker uses native input and efficient waits where appropriate, but no desktop application can guarantee an exact millisecond interval under system load.
 
 ## Actions
 
@@ -17,66 +45,43 @@ The **Input** menu offers:
 - **Custom sequence** to run the current sequence, or choose a saved sequence from the flyout at its right.
 - **Open custom sequence editor** to create or edit sequences.
 
-For mouse actions, choose **Single** or **Double** in the neighbouring Action menu. Keyboard actions use a normal key down/up pair.
+For mouse actions, choose **Single**, **Double**, or **Hold** in the neighbouring Action menu. Keyboard actions use a normal key down/up pair.
 
-When changing a key, the old global hotkey is temporarily not allowed to trigger AutoClicker. Press Escape to cancel key capture.
+When changing a hotkey, its existing binding is temporarily unable to trigger AutoClicker. Press Escape to cancel capture. Advanced mode can also use supported auxiliary mouse buttons as bindings; left and right buttons are deliberately excluded.
 
-## Input pulse
+## Input pulse and jitter
 
-Use the **Pulse** button to choose how long each generated click or key press stays down. The default is **3 ms**. Choose **Off** to send the original immediate down/up packet, or choose 1–5 ms when a game needs a short held input to recognize it.
+Use **Pulse** to choose how long each generated click or key press stays down. The default is **3 ms**. Choose **Off** to send the original immediate down/up packet, or choose 1–5 ms when a game needs a short held input to recognise it.
 
-Custom sequences inherit this setting for every click and key step by default. In the custom-sequence editor, clear **Use global input pulse** to opt that sequence out: all of its click/key steps then use immediate input while its explicit wait steps remain unchanged. The choice is saved with each sequence preset.
+Use **Jitter** to vary every configured base interval by a random earlier or later amount. If the selected variation is larger than the base interval, the effective delay remains at least 1 ms. When disabled, AutoClicker does not create jitter timing work.
 
-## Input jitter
-
-Use **Jitter** beside Pulse to vary every configured base interval by a random amount. Set the maximum variation from milliseconds up to 59.999 seconds; AutoClicker chooses a different earlier or later offset within that range for each action or complete custom-sequence run.
-
-Jitter is global, is saved with **Set as default** and full backups, and is off by default. The Jitter button uses an active accent when it is enabled. Use **Clear** in the Jitter dialog to set the maximum back to zero and disable it.
-
-For example, a 100 ms interval with up to 40 ms jitter results in delays from 60 to 140 ms. If the selected variation is larger than the base interval, AutoClicker still keeps the effective delay at least 1 ms. When disabled, AutoClicker does not create a jitter generator or add jitter timing work.
+Custom sequences inherit input pulse by default. In the sequence editor, clear **Use global input pulse** to make their input steps immediate while leaving explicit delay steps unchanged.
 
 ## Target window
 
 Targeting is optional. Leave **Executable name** blank to send input to whichever window is active. Enter an executable name such as `notepad.exe` to run only while any window from that program is active.
 
-Use the search icon beside **Executable name** to open the visible-window chooser for a specific target. Selecting a window stores both its executable name and title. If that window loses focus, AutoClicker skips clicks and keys until it is active again.
+Use the search icon beside **Executable name** to choose a specific visible window. Selecting a window stores its executable name and title. If that window loses focus, AutoClicker skips input until it is active again.
 
 For fixed mouse coordinates, AutoClicker also skips the click unless the point is inside the active target window's client area. This prevents a moved or resized window from causing a click in another app. Target-window mode does not support **Hold** actions.
-
-The live test area is disabled while target-window mode is active because generated input is restricted to the selected target.
-
-## Worker priority
-
-In **Settings**, the click worker defaults to **Normal** priority so it does not compete with the foreground game or app. **Above Normal** is an optional compatibility setting for systems where Windows delays the worker too often; it can affect the foreground app's scheduling, so use it only if it improves that specific setup.
 
 ## Repeat and position
 
 Choose one repeat mode:
 
-- **Repeat until stopped** keeps running until Stop or the global hotkey is used.
-- **Repeat _X_ times** completes the requested number of runs and stops itself.
+- **Repeat until stopped** keeps running until Stop or the hotkey is used.
+- **Repeat X times** completes the requested number of runs and stops itself.
 
-For mouse actions, select either:
-
-- **Current cursor position** — follows the pointer at the moment each action is sent.
-- **Fixed** — sends clicks at the supplied X/Y screen coordinates.
-
-Use the pencil beside the X/Y fields to pick a fixed position directly. The picker shows the live screen coordinates beside the cursor on each monitor; click anywhere to select that location, or press Escape to cancel. Choosing a location automatically switches to **Fixed** mode and fills in its X/Y values.
-
-Keyboard and custom-sequence actions do not need a cursor position, though a sequence can still contain mouse events.
-
-## Global hotkey
-
-The hotkey in the title bar starts and stops AutoClicker from anywhere. Click the pencil to capture a new one; the control changes to a back-arrow while capture is active, allowing cancellation. The hotkey is included in **Set as default** and full backups.
+For mouse actions, select either **Current cursor position** or **Fixed**. The pencil beside the X/Y fields opens a direct screen-position picker. Choosing a location switches to Fixed mode and fills its X/Y values.
 
 ## Live test area
 
 The live area is intentionally small. While running mouse input, hover it to see its counter and the latest measured interval. The counter resets after roughly three seconds with no observed clicks.
 
-While running a keyboard action, focus the field in the live area instead. It records received key presses and shows the measured interval. Custom sequences do not use the live tester because a sequence can contain several different event types.
+While running a keyboard action, focus the field in the live area instead. It records received key presses and shows the measured interval. The tester is unavailable for custom sequences, target-window mode, and while two or more Advanced actions are running.
 
 ## Start and stop
 
-The Start and Stop buttons are deliberately separate. This prevents the first generated click from immediately pressing the same control and stopping the run. Disabled buttons use a distinct subdued appearance and do not react to hover.
+The Simple-mode Start and Stop buttons are deliberately separate. This prevents the first generated click from immediately pressing the same control and stopping the run. Advanced tiles have their own controls while the profile is small enough; hotkeys always remain the primary toggle.
 
-Opening Settings is blocked while AutoClicker is active. Stop the current run first.
+Opening Settings is blocked while any action is active. Profile management and adding actions are also unavailable while an Advanced action is running.

@@ -1,6 +1,6 @@
 # OpenRGB lighting
 
-AutoClicker can optionally light the configured global hotkey on a compatible RGB keyboard while AutoClicker is active. It communicates only with a local OpenRGB SDK server at `127.0.0.1:6742`; it does not need iCUE, Synapse, or another vendor background application.
+AutoClicker can optionally light an active hotkey on a compatible RGB keyboard. It communicates only with a local OpenRGB SDK server at `127.0.0.1:6742`; it does not need iCUE, Synapse, or another vendor background application.
 
 ## Set it up
 
@@ -28,13 +28,19 @@ When AutoClicker starts OpenRGB, the main status label reports that briefly.
 
 ## Colours and effects
 
-Use the colour control to open the native Windows colour picker. After confirming a colour, the configuration dialog can immediately flash the chosen hotkey as a safe preview. The picker preview always restores the original LED state.
+Use the colour control to open the native Windows colour picker. After confirming a colour, the configuration dialog can immediately flash the chosen key as a safe preview. The picker preview always restores the original LED state.
 
 Effects:
 
 - **Constant** — key stays lit while AutoClicker is active.
 - **Blink** — key alternates on/off. Adjust the state duration.
 - **Pulse** — smooth fade in/out. It is deliberately capped at eight LED updates per second, including at the fastest setting, to keep resource use negligible.
+
+## Advanced-mode lighting
+
+In Advanced mode, app-wide lighting is the fallback. A profile can have its own lighting defaults, and an individual hotkey can have a final override. A hotkey therefore uses its own lighting when configured, otherwise its profile lighting, otherwise the app-wide setting.
+
+Right-click a hotkey tile to configure its lighting. A profile’s right-click menu configures profile lighting. The controls identify the level being edited, so changing one does not silently alter another.
 
 ## Compatibility and limits
 

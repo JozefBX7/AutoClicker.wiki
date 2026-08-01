@@ -1,6 +1,7 @@
 ### AutoClicker Wiki
 
 - [Home](Home)
+- [Quick start](Quick-Start)
 - [Getting started](Getting-Started)
 - [Using AutoClicker](Using-AutoClicker)
 - [Custom sequences](Custom-Sequences)

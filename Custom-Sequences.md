@@ -20,7 +20,7 @@ Events are displayed in execution order. A delay is independent of the key or cl
 
 ## Use and save a sequence
 
-Click **Use sequence** to put the edited sequence into the main window. Then select **Custom sequence** as the action.
+Click **Use sequence** to put the edited sequence into the main window. Then select **Custom sequence** as the action. In Advanced mode, select the action tile first so its custom sequence is edited.
 
 Saved presets are kept in the sequence library. Select **Custom sequence** in the main Input menu and the saved-preset flyout opens on its right. Choosing a preset copies its steps into the active custom sequence; the visible action remains simply **Custom sequence**.
 

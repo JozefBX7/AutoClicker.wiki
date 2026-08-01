@@ -26,6 +26,8 @@ Keep the `Data` folder with the executable when copying, moving, or updating the
 
 ## First run
 
+AutoClicker opens in **Simple mode** by default. It keeps a single action and global hotkey in one compact view.
+
 1. Pick an interval. The default is **100 ms**.
 2. Choose an action such as **Left click**, **Space**, or **Pick a key**.
 3. Choose whether to repeat until stopped or a set number of times.
@@ -33,6 +35,8 @@ Keep the `Data` folder with the executable when copying, moving, or updating the
 5. Stop with **Stop** or the same global hotkey.
 
 The app starts centred on screen. Use the pin icon to keep it above other windows, the theme icon to switch dark/light mode, and the centre bar above the footer to hide or show the configuration area.
+
+When you need several actions, switch to **Advanced** from the header or Settings. Advanced mode keeps named profiles, each with up to 15 independently configurable hotkeys. See [Quick start](Quick-Start) for the short Advanced-mode workflow.
 
 ## Important defaults
 
@@ -42,4 +46,4 @@ The app starts centred on screen. Use the pin icon to keep it above other window
 - Default position: current cursor position.
 - RGB lighting: disabled until explicitly configured.
 
-Use **Set as default** to make the current main-window choices the startup defaults. The confirmation explains that **Settings → Reset to defaults** can restore the original values.
+Use **Set as default** to make the current Simple-mode choices the startup defaults. Simple and Advanced defaults are separate. The confirmation explains that **Settings → Reset to defaults** can restore the original values.

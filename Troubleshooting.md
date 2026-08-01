@@ -10,6 +10,8 @@ If the app failed before showing a window, inspect `AutoClicker.log` beside the 
 
 Another application may have registered the same global hotkey. Choose a less common combination in the title-bar hotkey control. Escape cancels hotkey capture.
 
+In Advanced mode, bindings must be unique within a profile and a profile can hold up to 15 hotkeys. Check that the tile is enabled from its right-click menu, then stop other actions before changing profile or hotkey settings.
+
 ## The timing varies slightly
 
 Small variation is normal under Windows scheduling, especially at very short intervals or under game load. AutoClicker uses native input and efficient waits, but it cannot force the operating system to schedule every event at an exact instant.

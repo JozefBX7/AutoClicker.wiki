@@ -4,33 +4,53 @@
 
 On a fresh installation, AutoClicker follows Windows’ app light/dark preference. The title-bar theme button then switches between the matching dark and light themes and saves that explicit choice for later starts. The layout is intentionally identical in both modes; only colours and contrast change.
 
-The pin button keeps AutoClicker above other windows. Pin state is remembered. The centre bar at the footer edge hides or shows the configuration area; compact mode also hides **Set as default** and is remembered between runs. The optional worker-priority setting is also remembered. The app starts centred.
+The pin button keeps AutoClicker above other windows. Pin state is remembered. The centre bar at the footer edge hides or shows the configuration area; compact mode also hides **Set as default** in Simple mode and is remembered between runs. The optional worker-priority setting is also remembered. The selected Simple/Advanced mode is remembered too. The app starts centred.
 
 ## Defaults
 
-**Set as default** stores the full current main-window setup, including:
+**Set as default** stores the full current **Simple-mode** setup, including:
 
 - Interval, action, click type, repeat rule, and fixed position.
 - Chosen keyboard input or custom sequence.
 - Input-pulse duration, input jitter, and target-window restriction.
 - Global hotkey and its modifiers.
-- RGB settings.
+- The Simple-mode hotkey and modifiers.
 
-In **Settings**, **Reset to defaults** asks for confirmation and restores every setting to the original state, including F6, a 100 ms interval, a 3 ms input pulse, no target-window restriction, Normal worker priority, disabled RGB lighting, and enabled crash recovery.
+Advanced mode has its own global defaults and named profiles, so it does not inherit Simple-mode defaults. The Advanced footer and contextual menus control profile saving and inheritance.
+
+In **Settings**, **Reset to defaults** opens a scoped reset chooser:
+
+- **Reset Simple mode** restores the one-action startup configuration to its original values.
+- **Reset Advanced mode** removes saved Advanced profiles and restores the General profile, while keeping Advanced global defaults.
+- **Reset Advanced shared defaults** restores only the global Advanced values inherited by profiles and hotkeys.
+- **Reset everything** restores all of the above and app-wide settings, including F6, a 100 ms interval, a 3 ms input pulse, no target restriction, Normal worker priority, disabled RGB lighting, and enabled crash recovery.
 
 ## Full configuration backup
 
-Use **Settings → Configuration backup** for a portable JSON copy of your setup.
+Use **Settings → Configuration backup** for portable, versioned JSON copies of your setup. Choose the smallest useful scope:
+
+- **Everything** includes all app settings and data.
+- **Simple mode settings** includes only the Simple-mode startup configuration.
+- **Advanced mode & profiles** includes Advanced global defaults and all saved profiles.
+- **Custom sequences** includes only the sequence library.
 
 A full backup includes:
 
-- Main defaults and the current custom sequence.
+- Simple-mode and Advanced global defaults, profiles, and the current custom sequence.
 - RGB/OpenRGB configuration.
 - Theme, pin, and compact-window preference.
 - Worker-priority preference.
 - Every saved sequence preset.
 
-The backup has a schema version, allowing later app releases to retain backward compatibility. Importing applies the backup after validation; stop AutoClicker before importing.
+Focused restores accept either their matching export or a full backup, then use only the matching section. Explorer’s file filter lists the supported file types for the operation. Importing validates the backup first; stop AutoClicker before importing.
+
+## Profiles and sequence sharing
+
+Right-click a saved Advanced profile to **Export profile**. Use the **…** menu in the profile bar to import one. Profile files are self-contained and keep their profile defaults, lighting defaults, action settings, and order. Imported and copied actions receive new internal IDs and are limited to 15 actions per profile.
+
+Right-click selected hotkeys to copy them to another profile or create a new profile from them. If a destination already uses one of the same bindings, choose Replace, Skip, or Cancel once for the whole copy.
+
+The custom-sequence editor has its own import/export controls for sharing sequences without the rest of the configuration.
 
 ## Where files live
 
