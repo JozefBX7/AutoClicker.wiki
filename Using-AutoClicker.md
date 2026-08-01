@@ -85,3 +85,8 @@ While running a keyboard action, focus the field in the live area instead. It re
 The Simple-mode Start and Stop buttons are deliberately separate. This prevents the first generated click from immediately pressing the same control and stopping the run. Advanced tiles have their own controls while the profile is small enough; hotkeys always remain the primary toggle.
 
 Opening Settings is blocked while any action is active. Profile management and adding actions are also unavailable while an Advanced action is running.
+
+## Advanced default hierarchy
+
+In Advanced mode, interval, repeat, position, target window, jitter, and pulse inherit from the global Advanced defaults. A profile can override any of those defaults, and an individual hotkey can then override the profile value. Input and action type always belong to the individual hotkey.
+
