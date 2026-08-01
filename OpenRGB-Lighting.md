@@ -36,6 +36,10 @@ Effects:
 - **Blink** — key alternates on/off. Adjust the state duration.
 - **Pulse** — smooth fade in/out. It is deliberately capped at eight LED updates per second, including at the fastest setting, to keep resource use negligible.
 
+## Clear a stuck key
+
+An interrupted OpenRGB direct LED update can occasionally leave a single key highlighted. In **Settings → Keyboard lighting**, use the small first-aid button beside the lighting test controls to refresh the selected keyboard's current colour buffer. It does not choose a new OpenRGB effect or change your saved AutoClicker lighting settings.
+
 ## Advanced-mode lighting
 
 In Advanced mode, app-wide lighting is the fallback. A profile can have its own lighting defaults, and an individual hotkey can have a final override. A hotkey therefore uses its own lighting when configured, otherwise its profile lighting, otherwise the app-wide setting.
