@@ -12,6 +12,8 @@ AutoClicker can optionally light an active hotkey on a compatible RGB keyboard. 
 6. Use **Test hotkey lighting** to flash the selected hotkey three times. Its previous colour is restored afterwards.
 7. Save settings.
 
+If you want your keyboard to return to a preferred OpenRGB profile after active key lighting ends, choose an **Idle OpenRGB profile**. Leave it on **(None)** to keep this disabled.
+
 > **Screenshot placeholder — Keyboard lighting settings**
 >
 > Add one screenshot of the Keyboard lighting section with a selected keyboard, colour, and effect. Do not include device serial numbers or unrelated desktop content.

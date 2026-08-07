@@ -25,6 +25,8 @@ In **Settings**, **Reset to defaults** opens a scoped reset chooser:
 - **Reset Advanced shared defaults** restores only the global Advanced values inherited by profiles and hotkeys.
 - **Reset everything** restores all of the above and app-wide settings, including F6, a 100 ms interval, a 3 ms input pulse, no target restriction, Normal worker priority, disabled RGB lighting, and enabled crash recovery.
 
+The optional idle OpenRGB profile selection is an app-wide RGB setting, so it is reset only by **Reset everything**.
+
 ## Full configuration backup
 
 Use **Settings → Configuration backup** for portable, versioned JSON copies of your setup. Choose the smallest useful scope:
@@ -41,6 +43,8 @@ A full backup includes:
 - Theme, pin, and compact-window preference.
 - Worker-priority preference.
 - Every saved sequence preset.
+
+This includes the optional idle OpenRGB profile selection when one is set.
 
 Focused restores accept either their matching export or a full backup, then use only the matching section. Explorer’s file filter lists the supported file types for the operation. Importing validates the backup first; stop AutoClicker before importing.
 
