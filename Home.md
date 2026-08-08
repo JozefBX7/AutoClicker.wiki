@@ -41,6 +41,7 @@ Simple Mode:
 <img width="522" height="580" alt="image" src="https://github.com/user-attachments/assets/5a02bc48-b89f-4c84-a3d2-a6d1d6f9aef8" />
 <br>
 <br>
+
 Advanced Mode:
 
 <img width="522" height="600" alt="image" src="https://github.com/user-attachments/assets/5168d4b6-4c3a-4297-8b08-2320dcc08af2" />
