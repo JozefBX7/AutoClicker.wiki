@@ -14,6 +14,16 @@ AutoClicker can optionally light an active hotkey on a compatible RGB keyboard. 
 
 If you want your keyboard to return to a preferred OpenRGB profile after active key lighting ends, choose an **Idle OpenRGB profile**. Leave it on **(None)** to keep this disabled.
 
+## Use OpenRGB profiles with AutoClicker
+
+1. In OpenRGB, configure your keyboard colours/effects the way you want when AutoClicker is idle.
+2. Save that setup as an OpenRGB profile.
+3. In AutoClicker **Settings → Keyboard lighting**, click **Refresh profiles**.
+4. Select the profile in **Idle OpenRGB profile** and save settings.
+5. Use **Test profile** to apply it immediately.
+
+AutoClicker applies the selected idle profile when active hotkey lighting ends. The profile list comes from OpenRGB, so create or edit profiles in OpenRGB first, then refresh in AutoClicker.
+
 > **Screenshot placeholder — Keyboard lighting settings**
 >
 > Add one screenshot of the Keyboard lighting section with a selected keyboard, colour, and effect. Do not include device serial numbers or unrelated desktop content.
