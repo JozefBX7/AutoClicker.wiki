@@ -39,6 +39,7 @@ Use automated input only where it is permitted.
 Simple Mode:
 
 <img width="522" height="580" alt="image" src="https://github.com/user-attachments/assets/5a02bc48-b89f-4c84-a3d2-a6d1d6f9aef8" />
+<figcaption>Test</figcaption>
 <br>
 <br>
 
