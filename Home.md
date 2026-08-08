@@ -36,7 +36,9 @@ Use automated input only where it is permitted.
 
 ## Screenshots
 
-<img width="522" height="580" alt="image" src="https://github.com/user-attachments/assets/0f6def38-22d8-4c72-84c4-869067818f77" />
+<img width="522" height="580" alt="image" src="https://github.com/user-attachments/assets/5a02bc48-b89f-4c84-a3d2-a6d1d6f9aef8" />
+<img width="522" height="600" alt="image" src="https://github.com/user-attachments/assets/5168d4b6-4c3a-4297-8b08-2320dcc08af2" />
+
 
 ## Support and feedback
 
