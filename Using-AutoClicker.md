@@ -24,13 +24,13 @@ Advanced settings have three levels:
 2. **Profile defaults** apply to that profile’s hotkeys.
 3. **Hotkey overrides** apply only to the selected hotkey.
 
-Repeat rule, cursor position, target window, input jitter, and input pulse can be inherited or overridden independently at profile and hotkey level. The action itself—its hotkey, input, and interval—always belongs to that action. Lighting follows the same order: app lighting, then optional profile lighting, then optional hotkey lighting.
+Interval, repeat rule, cursor position, target window, input jitter, and input pulse can be inherited or overridden independently at profile and hotkey level. A hotkey uses its profile's interval by default; changing the Interval card first makes a hotkey-specific override. The hotkey binding and input always belong to that action. Lighting follows the same order: app lighting, then optional profile lighting, then optional hotkey lighting.
 
 Use the section overlay when editing a profile or hotkey to override it. The appropriate **Use app defaults** or inherited-defaults command can return selected sections, or all sections, to the parent level. In a multi-selection, only compatible shared operations are shown.
 
 ## Interval
 
-Set hours, minutes, seconds, and milliseconds. Clicking one of these fields selects its current value, ready to replace. The entered delay is the time between individual actions, or between complete custom-sequence runs.
+Set hours, minutes, seconds, and milliseconds. Clicking one of these fields selects its current value, ready to replace. The entered delay is the time between individual actions, or between complete custom-sequence runs. Hold hotkeys run continuously until stopped, so they do not use or override an interval.
 
 For demanding games or applications, Windows scheduling can still introduce small variation. AutoClicker uses native input and efficient waits where appropriate, but no desktop application can guarantee an exact millisecond interval under system load.
 
@@ -84,9 +84,10 @@ While running a keyboard action, focus the field in the live area instead. It re
 
 The Simple-mode Start and Stop buttons are deliberately separate. This prevents the first generated click from immediately pressing the same control and stopping the run. Advanced tiles have their own controls while the profile is small enough; hotkeys always remain the primary toggle.
 
+While one or more actions are active, the Windows taskbar shows an in-progress indicator. It returns to its normal state as soon as the final action stops.
+
 Opening Settings is blocked while any action is active. Profile management and adding actions are also unavailable while an Advanced action is running.
 
 ## Advanced default hierarchy
 
 In Advanced mode, interval, repeat, position, target window, jitter, and pulse inherit from the global Advanced defaults. A profile can override any of those defaults, and an individual hotkey can then override the profile value. Input and action type always belong to the individual hotkey.
-
