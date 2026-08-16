@@ -6,15 +6,15 @@ Use automated input only where it is permitted.
 
 ## Start here
 
-- [Quick start](Quick-Start) — the shortest route to a first action in Simple or Advanced mode.
-- [Getting started](Getting-Started) — install, portable use, and the first run.
-- [Using AutoClicker](Using-AutoClicker) — Simple mode, Advanced profiles, actions, timing, targeting, and the live test area.
-- [Custom sequences](Custom-Sequences) — build, save, select, and back up multi-action routines.
-- [OpenRGB lighting](OpenRGB-Lighting) — optional keyboard hotkey lighting.
-- [Settings, data, and backups](Settings-Data-and-Backups) — themes, defaults, configuration locations, and recovery.
-- [Reliability](Safety-and-Reliability) — closing behaviour, crash recovery, and logs.
-- [Updates and releases](Updates-and-Releases) — manual GitHub update checks and release publishing.
-- [Troubleshooting](Troubleshooting) — common setup and RGB issues.
+- [Quick start](Quick-Start) - the shortest route to a first action in Simple or Advanced mode.
+- [Getting started](Getting-Started) - install, portable use, and the first run.
+- [Using AutoClicker](Using-AutoClicker) - Simple mode, Advanced profiles, actions, timing, targeting, and the live test area.
+- [Custom sequences](Custom-Sequences) - build, save, select, and back up multi-action routines.
+- [OpenRGB lighting](OpenRGB-Lighting) - optional keyboard hotkey lighting.
+- [Settings, data, and backups](Settings-Data-and-Backups) - themes, defaults, configuration locations, and recovery.
+- [Reliability](Safety-and-Reliability) - closing behaviour, crash recovery, and logs.
+- [Updates and releases](Updates-and-Releases) - manual GitHub update checks and release publishing.
+- [Troubleshooting](Troubleshooting) - common setup and RGB issues.
 
 ## At a glance
 

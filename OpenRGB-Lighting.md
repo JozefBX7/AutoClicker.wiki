@@ -24,7 +24,7 @@ If you want your keyboard to return to a preferred OpenRGB profile after active 
 
 AutoClicker applies the selected idle profile when active hotkey lighting ends. The profile list comes from OpenRGB, so create or edit profiles in OpenRGB first, then refresh in AutoClicker.
 
-> **Screenshot placeholder — Keyboard lighting settings**
+> **Screenshot placeholder - Keyboard lighting settings**
 >
 > Add one screenshot of the Keyboard lighting section with a selected keyboard, colour, and effect. Do not include device serial numbers or unrelated desktop content.
 
@@ -44,9 +44,9 @@ Use the colour control to open the native Windows colour picker. After confirmin
 
 Effects:
 
-- **Constant** — key stays lit while AutoClicker is active.
-- **Blink** — key alternates on/off. Adjust the state duration.
-- **Pulse** — smooth fade in/out. It is deliberately capped at eight LED updates per second, including at the fastest setting, to keep resource use negligible.
+- **Constant** - key stays lit while AutoClicker is active.
+- **Blink** - key alternates on/off. Adjust the state duration.
+- **Pulse** - smooth fade in/out. It is deliberately capped at eight LED updates per second, including at the fastest setting, to keep resource use negligible.
 
 ## Clear a stuck key
 

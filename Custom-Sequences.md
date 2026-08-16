@@ -14,7 +14,7 @@ Open **Open custom sequence editor** from the Input menu.
 
 Events are displayed in execution order. A delay is independent of the key or click before it, which makes a routine easier to inspect and rearrange.
 
-> **Screenshot placeholder — Sequence editor**
+> **Screenshot placeholder - Sequence editor**
 >
 > Add one screenshot with a short mixed sequence selected, showing the action buttons, a delay event, and the saved-sequences area.
 
