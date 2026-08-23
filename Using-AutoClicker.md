@@ -14,7 +14,7 @@ Profiles are saved deliberately. A dot and save icon in the profile bar mean the
 - Press **?** in the Advanced header for this guidance inside the app.
 - Use **+** on the right of the tiles to add an action. It captures a key or supported mouse button immediately; cancelling capture removes the unfinished action.
 
-Right-click a tile for its enabled state, inherited defaults, lighting, copying, or deletion. Drag tiles by their header to reorder them. Right-click a profile to rename, duplicate, export, configure its defaults and lighting, or return selected settings to app defaults. The **…** profile menu imports a profile.
+Right-click a tile for its enabled state, enable-toggle hotkey, inherited defaults, lighting, copying, or deletion. **Configure enable-toggle hotkey…** captures an independent binding that switches only that action's run hotkey between enabled and disabled. The toggle binding remains available while the run hotkey is disabled; removing it does not change the action's enabled state. Drag tiles by their header to reorder them. Right-click a profile to rename, duplicate, export, configure its defaults and lighting, or return selected settings to app defaults. The **…** profile menu imports a profile.
 
 ## Defaults and overrides in Advanced mode
 
@@ -53,6 +53,8 @@ Choose a run style in the neighbouring Action menu:
 - **While held** repeats complete clicks, key presses, or custom sequences at the configured interval only while the action hotkey is physically held. Releasing the trigger or any required modifier stops that run.
 
 While held supports keyboard hotkeys, Middle mouse, Mouse 4, and Mouse 5. Wheel gestures cannot be held. A keyboard While-held action or sequence cannot send its own trigger key, which prevents generated input from retriggering itself. Because release controls the run, its repeat count is unavailable.
+
+An Advanced action's optional enable-toggle binding cannot overlap any run or enable-toggle binding in that profile. Disabling a running action stops its exact worker immediately. If a While-held action is enabled while its run key and required modifiers are already physically down, it starts immediately and remains tied to that trigger's release.
 
 When changing a hotkey, its existing binding is temporarily unable to trigger AutoClicker. Press Escape to cancel capture. Advanced mode can also use supported auxiliary mouse buttons as bindings; left and right buttons are deliberately excluded.
 

@@ -4,7 +4,11 @@
 
 On a fresh installation, AutoClicker follows Windows’ app light/dark preference. The title-bar theme button then switches between the matching dark and light themes and saves that explicit choice for later starts. The layout is intentionally identical in both modes; only colours and contrast change.
 
-The pin button keeps AutoClicker above other windows. Pin state is remembered. The centre bar at the footer edge hides or shows the configuration area; compact mode also hides **Set as default** in Simple mode and is remembered between runs. The optional worker-priority setting is also remembered. The selected Simple/Advanced mode is remembered too. The app starts centred.
+The pin button keeps AutoClicker above other windows. **Remember whether the window is pinned** is enabled by default. When it is enabled, **Apply a remembered pin immediately on launch** controls startup timing. Turn immediate pinning off to let AutoClicker launch normally and become pinned only after the first click or key press in its main window. Turn remembering off to make every launch start unpinned.
+
+The centre bar at the footer edge hides or shows the configuration area; compact mode also hides **Set as default** in Simple mode and is remembered between runs. The optional worker-priority setting is also remembered. The selected Simple/Advanced mode is remembered too.
+
+The first launch starts centred. After that, AutoClicker remembers the main window's last normal position. It restores that position using physical screen coordinates and keeps the window inside a visible work area if DPI, monitor arrangement, or the available monitors have changed.
 
 ## Defaults
 
@@ -40,7 +44,7 @@ A full backup includes:
 
 - Simple-mode and Advanced global defaults, profiles, and the current custom sequence.
 - RGB/OpenRGB configuration.
-- Theme, pin, and compact-window preference.
+- Theme, pin, pin-startup behavior, main-window position, and compact-window preference.
 - Worker-priority preference.
 - Every saved sequence preset.
 
@@ -50,7 +54,7 @@ Focused restores accept either their matching export or a full backup, then use 
 
 ## Profiles and sequence sharing
 
-Right-click a saved Advanced profile to **Export profile**. Use the **…** menu in the profile bar to import one. Profile files are self-contained and keep their profile defaults, lighting defaults, action settings, and order. Imported and copied actions receive new internal IDs and are limited to 15 actions per profile.
+Right-click a saved Advanced profile to **Export profile**. Use the **…** menu in the profile bar to import one. Profile files are self-contained and keep their profile defaults, lighting defaults, action settings, enable-toggle bindings, and order. Imported and copied actions receive new internal IDs and are limited to 15 actions per profile.
 
 Right-click selected hotkeys to copy them to another profile or create a new profile from them. If a destination already uses one of the same bindings, choose Replace, Skip, or Cancel once for the whole copy.
 
@@ -60,7 +64,7 @@ The custom-sequence editor has its own import/export controls for sharing sequen
 
 Installed copies use `%LocalAppData%\AutoClicker`. Portable copies use a `Data` folder beside `AutoClicker.exe`.
 
-The app uses separate JSON files for defaults, RGB configuration, appearance, UI preferences, and the sequence library. You generally should use the backup controls rather than hand-editing these files.
+The app uses separate JSON files for Simple defaults, Advanced shared defaults, profiles, sequences, RGB configuration, appearance, and application preferences. Current application-wide behavior such as pinning, mode, worker priority, hotkey-modifier support, and crash recovery is stored in `application-preferences.json`; older `ui-preferences.json` and RGB-owned crash-recovery values are migrated automatically. You generally should use the backup controls rather than hand-editing these files.
 
 ## Logs
 

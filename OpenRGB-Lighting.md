@@ -28,7 +28,7 @@ AutoClicker applies the selected idle profile when active hotkey lighting ends. 
 >
 > Add one screenshot of the Keyboard lighting section with a selected keyboard, colour, and effect. Do not include device serial numbers or unrelated desktop content.
 
-AutoClicker recognises keyboards reported as keyboards and also attempts sensible matches for common vendor/model names such as Corsair devices. It remembers a selected keyboard by name and gracefully uses a single detected keyboard if the exact device index changes.
+AutoClicker trusts devices that OpenRGB reports as keyboards. For older or unusual OpenRGB integrations that report an unknown device type, it uses generic keyboard class descriptions and key-layout evidence rather than hard-coded vendor or model names. It remembers a selected keyboard by name and gracefully uses a single detected keyboard if the exact device index changes.
 
 ## Automatic OpenRGB startup
 
@@ -46,7 +46,7 @@ Effects:
 
 - **Constant** - key stays lit while AutoClicker is active.
 - **Blink** - key alternates on/off. Adjust the state duration.
-- **Pulse** - smooth fade in/out. It is deliberately capped at eight LED updates per second, including at the fastest setting, to keep resource use negligible.
+- **Pulse** - smooth fade in/out. Its frame count and update cadence are bounded so faster effects stay responsive without allowing unbounded LED-update work.
 
 ## Clear a stuck key
 

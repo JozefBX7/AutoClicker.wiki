@@ -34,7 +34,7 @@ AutoClicker opens in **Simple mode** by default. It keeps a single action and gl
 4. Press **Start**, or use the global hotkey shown in the title bar (F6 by default).
 5. Stop with **Stop** or the same global hotkey.
 
-The app starts centred on screen. Use the pin icon to keep it above other windows, the theme icon to switch dark/light mode, and the centre bar above the footer to hide or show the configuration area.
+On the first launch, the app starts centred on screen. Later launches restore its last normal window position. If a monitor was removed or rearranged, AutoClicker moves the window back into a visible work area. Use the pin icon to keep it above other windows, the theme icon to switch dark/light mode, and the centre bar above the footer to hide or show the configuration area. Settings can remember the pinned state and either apply it immediately at launch or wait until the first interaction with the main window.
 
 When you need several actions, switch to **Advanced** from the header or Settings. Advanced mode keeps named profiles, each with up to 15 independently configurable hotkeys. See [Quick start](Quick-Start) for the short Advanced-mode workflow.
 

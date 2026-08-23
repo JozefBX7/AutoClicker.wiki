@@ -9,10 +9,19 @@ Open **Open custom sequence editor** from the Input menu.
 - The left, middle, and right mouse buttons add their event immediately.
 - The keyboard icon waits for the next key press, then adds that key event.
 - The delay button adds a separate wait event. If an event is selected, the delay is placed after it.
-- Use the up/down arrows or drag and drop to reorder events.
-- Use × to remove the selected event.
+- Select an input event and choose **Press**, **Hold down**, or **Release**. A Hold event sends a real input-down event; a later matching Release event sends its input-up event.
+- Use Ctrl-click or Shift-click to select several events. Drag any selected event, or use the up/down arrows, to move the selection together without changing its internal order.
+- Right-click an event or selection to remove, duplicate, copy, paste, or select all. Context-menu paste inserts after the event that was right-clicked; Ctrl+V pastes after the current selection. The standard Ctrl+A, Ctrl+C, Ctrl+V, Ctrl+D, and Delete shortcuts work too.
+- Right-click a Hold event and choose **Add matching release at end** when no later matching Release exists. The new Release remains selected so it can be dragged into the intended position.
+- Use × to remove the selected event or events.
 
 Events are displayed in execution order. A delay is independent of the key or click before it, which makes a routine easier to inspect and rearrange.
+
+The timeline preview summarizes the explicit duration and each held span as the list changes. It only calculates from the editor contents; previewing never sends mouse or keyboard input.
+
+Hold and Release events must be balanced. A sequence cannot release an input that is not held, hold the same input twice, use a normal press while that input is held, or finish without releasing it. Several different inputs may be held together, which supports chords such as holding Ctrl, pressing another key, then releasing Ctrl. Held keyboard events repeat like a physical held key.
+
+Stopping, cancelling, closing, or encountering an execution failure releases every input that the sequence still has down. Stateful holds are unavailable with target-window mode because the target could lose focus while an input remains held. A sequence also cannot send its own keyboard hotkey, preventing generated input from retriggering the binding.
 
 > **Screenshot placeholder - Sequence editor**
 >

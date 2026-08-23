@@ -25,11 +25,11 @@ Use automated input only where it is permitted.
 - Fixed cursor coordinates or the current pointer position.
 - Optional executable or specific-window targeting while the target is foreground.
 - Configurable 0–5 ms input pulses for games that need a short held input.
-- Custom sequences with click, key, and independent wait events.
+- Custom sequences with press, held-input, matching-release, and independent wait events, plus multi-select editing and a non-running timeline preview.
 - Saved sequence presets, full backups, and sequence import/export.
 - Keyboard hotkeys and supported auxiliary mouse-button hotkeys, with per-profile enable/disable and concurrent actions.
 - Global, profile, and hotkey-level inherited repeat, position, targeting, jitter, pulse, and lighting settings.
-- Global configurable hotkey (F6 by default in Simple mode), pin-to-top, dark/light themes, and a compact view.
+- Global configurable hotkey (F6 by default in Simple mode), per-action enable-toggle bindings in Advanced mode, Single/Double/Hold/While-held execution, remembered or delayed pin-to-top, dark/light themes, and a compact view.
 - Optional local OpenRGB key lighting while active, including per-profile and per-hotkey overrides.
 - Scoped backups/restores plus individual profile import/export.
 - One running instance, a global stop hotkey, and optional crash recovery.

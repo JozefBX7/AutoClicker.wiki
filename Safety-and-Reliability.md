@@ -13,6 +13,9 @@ AutoClicker stops active input when you stop or close it. Crash recovery is opti
 - Opening an owned dialog or editor stops automation, and registered hotkeys are ignored until that context closes.
 - **While held** monitors the physical trigger and required modifiers, stopping its exact run when any are released. Key-repeat messages do not start extra workers.
 - A keyboard While-held action is rejected if its generated key or custom sequence contains its own trigger key. Wheel gestures are also rejected because they have no held state.
+- Registered keyboard hotkeys suppress Windows key-repeat messages. An Advanced enable-toggle binding therefore changes state once per physical press, remains registered while its run hotkey is disabled, and stops that action before unregistering its run binding.
+- Run and enable-toggle bindings cannot overlap within a profile. An action is also rejected if its generated keyboard input could fire either of its own bindings.
+- Custom-sequence Hold events require matching Release events. Any input still down during cancellation, shutdown, or a worker failure is released automatically; target-window mode rejects stateful sequence holds so focus cannot move while an input remains down.
 
 ## GUI heartbeat
 
