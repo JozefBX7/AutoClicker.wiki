@@ -1,6 +1,6 @@
 # Custom sequences
 
-A custom sequence is an ordered list of input events. Each full sequence is repeated using the main interval; waits inside the list occur exactly where they are placed.
+A custom sequence is an ordered list of input events. Each full sequence is repeated using the main interval; waits inside the list occur exactly where they are placed. A sequence can also use **While held** to repeat at that interval only while its hotkey remains physically held.
 
 ## Build a sequence
 
@@ -44,3 +44,5 @@ To repeat a left click followed by Space:
 4. Use the sequence, choose **Custom sequence** in the main window, then start it.
 
 The main interval controls the gap before the next complete run; the explicit delay controls the gap inside the run.
+
+For a press-and-hold sequence, choose **While held** from the Action menu after selecting **Custom sequence**. The sequence stops when the trigger or a required modifier is released. A keyboard sequence cannot use the same key as its While-held hotkey, because generated input must not be able to sustain or retrigger its own run.

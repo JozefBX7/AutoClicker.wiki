@@ -10,6 +10,9 @@ AutoClicker stops active input when you stop or close it. Crash recovery is opti
 - Closing the window or ending the app stops the active run.
 - A single-instance mutex prevents two copies from running. Starting a second copy focuses the existing window instead.
 - Settings cannot be opened while an action is active, and profile management is paused while an Advanced action is running.
+- Opening an owned dialog or editor stops automation, and registered hotkeys are ignored until that context closes.
+- **While held** monitors the physical trigger and required modifiers, stopping its exact run when any are released. Key-repeat messages do not start extra workers.
+- A keyboard While-held action is rejected if its generated key or custom sequence contains its own trigger key. Wheel gestures are also rejected because they have no held state.
 
 ## GUI heartbeat
 

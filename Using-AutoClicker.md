@@ -30,7 +30,7 @@ Use the section overlay when editing a profile or hotkey to override it. The app
 
 ## Interval
 
-Set hours, minutes, seconds, and milliseconds. Clicking one of these fields selects its current value, ready to replace. The entered delay is the time between individual actions, or between complete custom-sequence runs. Hold hotkeys run continuously until stopped, so they do not use or override an interval.
+Set hours, minutes, seconds, and milliseconds. Clicking one of these fields selects its current value, ready to replace. The entered delay is the time between individual actions, or between complete custom-sequence runs. **While held** uses the interval from the action's normal global, profile, or hotkey level. **Hold** hotkeys run continuously until stopped, so they do not use or override an interval.
 
 For demanding games or applications, Windows scheduling can still introduce small variation. AutoClicker uses native input and efficient waits where appropriate, but no desktop application can guarantee an exact millisecond interval under system load.
 
@@ -45,7 +45,14 @@ The **Input** menu offers:
 - **Custom sequence** to run the current sequence, or choose a saved sequence from the flyout at its right.
 - **Open custom sequence editor** to create or edit sequences.
 
-For mouse actions, choose **Single**, **Double**, or **Hold** in the neighbouring Action menu. Keyboard actions use a normal key down/up pair.
+Choose a run style in the neighbouring Action menu:
+
+- **Single** sends one complete click or key press per interval.
+- **Double** sends two complete clicks per interval.
+- **Hold** sends one input-down event and keeps it down until the action is stopped. It does not use the interval.
+- **While held** repeats complete clicks, key presses, or custom sequences at the configured interval only while the action hotkey is physically held. Releasing the trigger or any required modifier stops that run.
+
+While held supports keyboard hotkeys, Middle mouse, Mouse 4, and Mouse 5. Wheel gestures cannot be held. A keyboard While-held action or sequence cannot send its own trigger key, which prevents generated input from retriggering itself. Because release controls the run, its repeat count is unavailable.
 
 When changing a hotkey, its existing binding is temporarily unable to trigger AutoClicker. Press Escape to cancel capture. Advanced mode can also use supported auxiliary mouse buttons as bindings; left and right buttons are deliberately excluded.
 
@@ -72,6 +79,8 @@ Choose one repeat mode:
 - **Repeat until stopped** keeps running until Stop or the hotkey is used.
 - **Repeat X times** completes the requested number of runs and stops itself.
 
+**Hold** and **While held** have their own stopping rules, so finite repeat is unavailable for those action types.
+
 For mouse actions, select either **Current cursor position** or **Fixed**. The pencil beside the X/Y fields opens a direct screen-position picker. Choosing a location switches to Fixed mode and fills its X/Y values.
 
 ## Live test area
@@ -87,6 +96,8 @@ The Simple-mode Start and Stop buttons are deliberately separate. This prevents 
 While one or more actions are active, the Windows taskbar shows an in-progress indicator. It returns to its normal state as soon as the final action stops.
 
 Opening Settings is blocked while any action is active. Profile management and adding actions are also unavailable while an Advanced action is running.
+
+Registered hotkeys do not run actions while an owned dialog is open, including Settings, Help, confirmations, pickers, and the custom sequence editor. Opening one of these contexts also stops active automation so captured keys and clicks cannot leak into a macro.
 
 ## Advanced default hierarchy
 
