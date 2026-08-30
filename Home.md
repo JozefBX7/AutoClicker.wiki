@@ -19,13 +19,13 @@ Use automated input only where it is permitted.
 ## At a glance
 
 - Simple mode for one focused action, or Advanced profiles with up to 15 independently configurable hotkeys.
-- Left, middle, and right mouse input; single, double, or hold click.
+- All five standard mouse buttons plus vertical and horizontal scrolling; single, double, hold, or while-held behavior where the input supports it.
 - Space, Enter, or any picked keyboard key.
 - Repeating until stopped or for a chosen number of runs.
 - Fixed cursor coordinates or the current pointer position.
 - Optional executable or specific-window targeting while the target is foreground.
 - Configurable 0–5 ms input pulses for games that need a short held input.
-- Custom sequences with press, held-input, matching-release, and independent wait events, plus multi-select editing and a non-running timeline preview.
+- Custom sequences with press, persistent or timed held-input, release, and independent wait events, plus activity recording, multi-select editing, and a non-running timeline preview.
 - Saved sequence presets, full backups, and sequence import/export.
 - Keyboard hotkeys and supported auxiliary mouse-button hotkeys, with per-profile enable/disable and concurrent actions.
 - Global, profile, and hotkey-level inherited repeat, position, targeting, jitter, pulse, and lighting settings.

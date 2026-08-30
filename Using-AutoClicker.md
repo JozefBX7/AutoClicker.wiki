@@ -38,12 +38,15 @@ For demanding games or applications, Windows scheduling can still introduce smal
 
 The **Input** menu offers:
 
-- **Left click**, **Middle click**, and **Right click**.
+- **Left click**, **Middle click**, **Right click**, **Mouse 4 click**, and **Mouse 5 click**.
+- **Scroll up**, **Scroll down**, **Scroll left**, and **Scroll right**.
 - **Space** and **Enter**.
 - **Custom key** to reuse a previously chosen key.
 - **Pick a key…** to capture the next key pressed.
 - **Custom sequence** to run the current sequence, or choose a saved sequence from the flyout at its right.
 - **Open custom sequence editor** to create or edit sequences.
+
+The custom sequence editor can record keyboard activity, all five standard mouse buttons, and vertical or horizontal scrolling, then preview the exact finalized event list before inserting it. Recording can include transition delays. The optional **Treat brief inputs as presses instead of short holds** setting is off by default and turns isolated keyboard or mouse-button taps of 160 ms or less into normal Press events while preserving longer holds and chords. Scroll events are always immediate Press events.
 
 Choose a run style in the neighbouring Action menu:
 
@@ -53,6 +56,8 @@ Choose a run style in the neighbouring Action menu:
 - **While held** repeats complete clicks, key presses, or custom sequences at the configured interval only while the action hotkey is physically held. Releasing the trigger or any required modifier stops that run.
 
 While held supports keyboard hotkeys, Middle mouse, Mouse 4, and Mouse 5. Wheel gestures cannot be held. A keyboard While-held action or sequence cannot send its own trigger key, which prevents generated input from retriggering itself. Because release controls the run, its repeat count is unavailable.
+
+Scroll inputs support Single, Double, and While held actions. They do not support Hold because a wheel event has no down state to maintain.
 
 An Advanced action's optional enable-toggle binding cannot overlap any run or enable-toggle binding in that profile. Disabling a running action stops its exact worker immediately. If a While-held action is enabled while its run key and required modifiers are already physically down, it starts immediately and remains tied to that trigger's release.
 
